@@ -14,7 +14,7 @@
     "adapter-drizzle": "workspace:^",
     "better-sqlite3": "^8.4.0",
     "drizzle-orm": "^0.30.4",
-    "next": "^14.1.1",
+    "next": "^15.5.18",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
